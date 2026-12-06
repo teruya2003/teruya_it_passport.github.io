@@ -429,3 +429,14 @@ th {
 .result-image:hover {
   transform: scale(1.05);
 }
+
+.footer-legal {
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+
+.footer-legal a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
